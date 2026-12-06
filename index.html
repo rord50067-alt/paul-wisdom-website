@@ -4,203 +4,333 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Paul Wisdom | Official Website</title>
+<title>Paul Wisdom | Digital World</title>
+
+<meta name="description" content="Explore technology, artificial intelligence, computers, web development, education and innovation at Paul Wisdom Digital World.">
 
 <style>
 * {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  scroll-behavior: smooth;
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+:root {
+--gold:#d4af37;
+--black:#080b12;
+--card:#141b29;
+--white:#ffffff;
+--grey:#b8c0ce;
 }
 
 body {
-  background: #080808;
-  color: #eee;
-  font-family: Arial, sans-serif;
-  line-height: 1.7;
+font-family:Arial,sans-serif;
+background:var(--black);
+color:white;
+line-height:1.7;
 }
 
 header {
-  background: #080808;
-  padding: 22px;
-  text-align: center;
-  border-bottom: 1px solid #b89445;
+background:#101725;
+padding:20px 5%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+flex-wrap:wrap;
+gap:15px;
+position:sticky;
+top:0;
+z-index:100;
+border-bottom:1px solid #30394a;
 }
 
 .logo {
-  color: #d4af37;
-  font-size: 28px;
-  font-weight: bold;
-  letter-spacing: 3px;
+font-size:22px;
+font-weight:bold;
+color:var(--gold);
 }
 
 nav {
-  background: #111;
-  padding: 18px 10px;
-  text-align: center;
-  position: sticky;
-  top: 0;
-  z-index: 10;
+display:flex;
+flex-wrap:wrap;
+gap:15px;
 }
 
 nav a {
-  color: #d4af37;
-  text-decoration: none;
-  margin: 10px;
-  font-size: 14px;
+color:white;
+text-decoration:none;
+font-size:13px;
 }
 
 nav a:hover {
-  color: white;
+color:var(--gold);
 }
 
 .hero {
-  min-height: 550px;
-  padding: 130px 20px;
-  text-align: center;
-  background:
-  linear-gradient(rgba(0,0,0,.75),rgba(0,0,0,.85)),
-  url("https://images.unsplash.com/photo-1518770660439-4636190af475?w=1600");
-  background-size: cover;
-  background-position: center;
+min-height:600px;
+display:flex;
+align-items:center;
+padding:70px 8%;
+background:
+linear-gradient(90deg,rgba(0,0,0,.9),rgba(0,0,0,.35)),
+url("https://images.unsplash.com/photo-1518770660439-4636190af475?w=1600");
+background-size:cover;
+background-position:center;
+}
+
+.hero-content {
+max-width:700px;
 }
 
 .hero h1 {
-  color: #d4af37;
-  font-size: 45px;
-  margin-bottom: 20px;
+font-size:clamp(38px,7vw,65px);
+line-height:1.2;
+margin:20px 0;
+}
+
+.hero h1 span {
+color:var(--gold);
 }
 
 .hero p {
-  font-size: 19px;
-  max-width: 700px;
-  margin: auto;
+font-size:18px;
+color:#ddd;
 }
 
-.gold-button {
-  display: inline-block;
-  background: #d4af37;
-  color: #080808;
-  padding: 13px 28px;
-  margin-top: 28px;
-  border-radius: 5px;
-  text-decoration: none;
-  font-weight: bold;
+.button {
+display:inline-block;
+background:var(--gold);
+color:#080808;
+padding:13px 24px;
+margin-top:25px;
+text-decoration:none;
+border-radius:5px;
+font-weight:bold;
 }
 
 section {
-  padding: 75px 20px;
-  text-align: center;
-  border-bottom: 1px solid #252525;
+padding:75px 7%;
 }
 
-section h2 {
-  color: #d4af37;
-  font-size: 32px;
-  margin-bottom: 25px;
+.section-title {
+text-align:center;
+margin-bottom:40px;
 }
 
-.section-text {
-  max-width: 750px;
-  margin: auto;
-  color: #ccc;
+.section-title h2 {
+font-size:32px;
+margin-bottom:10px;
+}
+
+.section-title span {
+color:var(--gold);
+}
+
+.section-title p {
+color:var(--grey);
+}
+
+.intro {
+background:#101725;
+text-align:center;
+}
+
+.intro p {
+max-width:850px;
+margin:auto;
+color:var(--grey);
 }
 
 .cards {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 22px;
-  margin-top: 35px;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+gap:22px;
 }
 
 .card {
-  background: #151515;
-  border: 1px solid #8b702e;
-  border-radius: 12px;
-  padding: 28px;
-  width: 280px;
-  transition: .3s;
+background:var(--card);
+border:1px solid #30394a;
+border-radius:12px;
+overflow:hidden;
+transition:.3s;
 }
 
 .card:hover {
-  transform: translateY(-7px);
-  border-color: #d4af37;
+transform:translateY(-6px);
+border-color:var(--gold);
+}
+
+.card img {
+width:100%;
+height:180px;
+object-fit:cover;
+}
+
+.card-content {
+padding:23px;
 }
 
 .card h3 {
-  color: #d4af37;
-  margin-bottom: 12px;
+color:var(--gold);
+margin-bottom:12px;
 }
 
 .card p {
-  color: #ccc;
+color:var(--grey);
+font-size:14px;
+}
+
+.icon {
+font-size:38px;
+margin-bottom:12px;
+}
+
+.dark-section {
+background:#101725;
+}
+
+.lesson {
+background:#141b29;
+padding:25px;
+border-left:4px solid var(--gold);
+border-radius:8px;
+margin-bottom:20px;
+}
+
+.lesson h3 {
+color:var(--gold);
+margin-bottom:10px;
+}
+
+.lesson p {
+color:var(--grey);
+}
+
+.lesson code {
+display:block;
+background:#05080e;
+padding:15px;
+margin-top:12px;
+border-radius:6px;
+color:#8de0a1;
+overflow-x:auto;
 }
 
 .gallery {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 18px;
-  margin-top: 30px;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:15px;
 }
 
 .gallery img {
-  width: 280px;
-  height: 190px;
-  object-fit: cover;
-  border-radius: 10px;
-  border: 2px solid #d4af37;
+width:100%;
+height:220px;
+object-fit:cover;
+border-radius:10px;
+transition:.3s;
 }
 
-.video-box {
-  max-width: 700px;
-  margin: 30px auto;
+.gallery img:hover {
+transform:scale(1.03);
 }
 
-.video-box video {
-  width: 100%;
-  border-radius: 10px;
+.video-grid {
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
 }
 
-.contact-box {
-  background: #151515;
-  max-width: 650px;
-  padding: 35px;
-  margin: auto;
-  border: 1px solid #d4af37;
-  border-radius: 12px;
+.video-card {
+background:var(--card);
+padding:15px;
+border-radius:12px;
+border:1px solid #30394a;
 }
 
-.contact-box a {
-  color: #d4af37;
+.video-card iframe {
+width:100%;
+aspect-ratio:16/9;
+border:0;
+border-radius:8px;
+}
+
+.video-card h3 {
+color:var(--gold);
+margin:12px 0;
+}
+
+.video-card p {
+color:var(--grey);
+font-size:14px;
+}
+
+.facts {
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+
+.fact {
+background:var(--card);
+padding:25px;
+border-radius:10px;
+text-align:center;
+}
+
+.fact h3 {
+color:var(--gold);
+margin-bottom:10px;
+}
+
+.contact {
+text-align:center;
+background:#101725;
+}
+
+.contact a {
+color:var(--gold);
 }
 
 footer {
-  background: #050505;
-  color: #aaa;
-  text-align: center;
-  padding: 35px;
+background:#05070b;
+text-align:center;
+padding:35px 15px;
+color:var(--grey);
 }
 
 footer strong {
-  color: #d4af37;
+color:var(--gold);
 }
 
-@media(max-width:600px) {
-  .hero h1 {
-    font-size: 32px;
-  }
+#top {
+position:fixed;
+bottom:20px;
+right:20px;
+background:var(--gold);
+color:black;
+padding:12px 17px;
+border-radius:50%;
+text-decoration:none;
+font-weight:bold;
+}
 
-  nav a {
-    display: inline-block;
-    margin: 6px;
-  }
+@media(max-width:650px) {
+header {
+justify-content:center;
+}
 
-  section {
-    padding: 55px 15px;
-  }
+nav {
+justify-content:center;
+}
+
+.hero {
+min-height:500px;
+}
+
+section {
+padding:55px 5%;
+}
 }
 </style>
 </head>
@@ -209,187 +339,481 @@ footer strong {
 
 <header>
 <div class="logo">PAUL WISDOM</div>
-<p>Personal Website & Digital Portfolio</p>
-</header>
 
 <nav>
-<a href="#home">HOME</a>
-<a href="#about">ABOUT</a>
-<a href="#skills">SKILLS</a>
-<a href="#services">SERVICES</a>
-<a href="#projects">PROJECTS</a>
-<a href="#gallery">GALLERY</a>
-<a href="#videos">VIDEOS</a>
-<a href="#contact">CONTACT</a>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#technology">Technology</a>
+<a href="#learning">Learning</a>
+<a href="#videos">Videos</a>
+<a href="#gallery">Gallery</a>
+<a href="#contact">Contact</a>
 </nav>
+</header>
+
+<!-- HOMEPAGE -->
 
 <div class="hero" id="home">
-<h1>Welcome to Paul Wisdom's World</h1>
-<p>
-Learning today, building tomorrow.
-Exploring technology, creativity and new opportunities.
+<div class="hero-content">
+
+<p style="color:#d4af37;letter-spacing:4px;">
+WELCOME TO MY DIGITAL WORLD
 </p>
-<a href="#about" class="gold-button">DISCOVER MY JOURNEY</a>
+
+<h1>Discover The Future Of <span>Technology</span></h1>
+
+<p>
+Explore computers, artificial intelligence,
+the internet, programming, digital creativity
+and the amazing world of modern technology.
+</p>
+
+<a href="#technology" class="button">
+EXPLORE THE DIGITAL WORLD
+</a>
+
+</div>
 </div>
 
-<section id="about">
-<h2>About Me</h2>
-<div class="section-text">
-<p>
-My name is Paul Wisdom. I am an ambitious young person
-with a passion for technology, creativity and learning.
-</p>
-<br>
-<p>
-I enjoy discovering new skills, exploring the digital world
-and challenging myself to become better every day.
-</p>
-<br>
-<p>
-My ambition is to become a professional web developer
-and create useful digital experiences for people around the world.
-</p>
+<!-- INTRODUCTION -->
+
+<section class="intro" id="about">
+
+<div class="section-title">
+<h2>About <span>Paul Wisdom</span></h2>
+<p>The person behind Digital World</p>
 </div>
+
+<p>
+Welcome to Paul Wisdom Digital World.
+
+This platform is created to explore the fascinating
+world of technology, education, creativity and innovation.
+
+My passion is learning new things, discovering digital
+opportunities and sharing useful information with others.
+
+Whether you are interested in computers, mobile phones,
+artificial intelligence, programming or the internet,
+there is something interesting here for you.
+
+Learn something new, explore new ideas and discover
+what technology can make possible.
+</p>
+
 </section>
 
-<section id="skills">
-<h2>My Skills</h2>
-<p class="section-text">
-I am developing my knowledge of web development
-and modern technology.
-</p>
+<!-- TECHNOLOGY -->
+
+<section id="technology">
+
+<div class="section-title">
+<h2>Explore <span>Technology</span></h2>
+<p>Discover different areas of the digital world.</p>
+</div>
 
 <div class="cards">
+
 <div class="card">
-<h3>HTML</h3>
-<p>Learning to build the structure of websites.</p>
+<img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=700" alt="Computer technology">
+<div class="card-content">
+<h3>Computer Technology</h3>
+<p>
+Learn about computers, processors, memory,
+storage devices, operating systems and how
+computers work.
+</p>
+</div>
 </div>
 
 <div class="card">
-<h3>CSS</h3>
-<p>Learning to create beautiful website designs.</p>
+<img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=700" alt="Artificial intelligence">
+<div class="card-content">
+<h3>Artificial Intelligence</h3>
+<p>
+Discover AI, machine learning, intelligent
+robots and how artificial intelligence is
+changing the modern world.
+</p>
+</div>
 </div>
 
 <div class="card">
-<h3>JavaScript</h3>
-<p>Preparing to create interactive websites.</p>
+<img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=700" alt="Digital teamwork">
+<div class="card-content">
+<h3>Digital Technology</h3>
+<p>
+Explore digital communication, online
+platforms, cloud computing and modern
+digital services.
+</p>
+</div>
 </div>
 
 <div class="card">
-<h3>Creative Thinking</h3>
-<p>Exploring ideas and finding digital solutions.</p>
+<img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=700" alt="Cybersecurity">
+<div class="card-content">
+<h3>Cybersecurity</h3>
+<p>
+Learn about passwords, online privacy,
+internet safety and how to protect
+your digital information.
+</p>
 </div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1526378722484-bd91ca387e72?w=700" alt="Programming">
+<div class="card-content">
+<h3>Programming</h3>
+<p>
+Discover coding languages, software
+development and how programmers
+create digital products.
+</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=700" alt="Smartphone">
+<div class="card-content">
+<h3>Mobile Technology</h3>
+<p>
+Learn about smartphones, mobile apps,
+mobile networks and the technology
+inside modern phones.
+</p>
+</div>
+</div>
+
 </div>
 </section>
 
-<section id="services">
-<h2>My Services</h2>
+<!-- WEB DEVELOPMENT -->
+
+<section class="dark-section" id="learning">
+
+<div class="section-title">
+<h2>Learn <span>Web Development</span></h2>
+<p>Start learning how websites are created.</p>
+</div>
+
+<div class="lesson">
+<h3>Lesson 1: What is HTML?</h3>
+<p>
+HTML means HyperText Markup Language.
+It provides the structure of a website.
+It creates headings, paragraphs, images,
+links and other page elements.
+</p>
+
+<code>
+&lt;h1&gt;Hello World&lt;/h1&gt;<br>
+&lt;p&gt;Welcome to my website.&lt;/p&gt;
+</code>
+</div>
+
+<div class="lesson">
+<h3>Lesson 2: What is CSS?</h3>
+<p>
+CSS means Cascading Style Sheets.
+It controls the appearance of websites,
+including colours, fonts, backgrounds,
+spacing and layouts.
+</p>
+
+<code>
+h1 {<br>
+&nbsp;&nbsp;color: gold;<br>
+&nbsp;&nbsp;font-size: 35px;<br>
+}
+</code>
+</div>
+
+<div class="lesson">
+<h3>Lesson 3: What is JavaScript?</h3>
+<p>
+JavaScript makes websites interactive.
+It can respond to clicks, update content,
+create animations and perform calculations.
+</p>
+
+<code>
+function welcome() {<br>
+&nbsp;&nbsp;alert("Welcome to Digital World!");<br>
+}
+</code>
+</div>
+
+<div class="lesson">
+<h3>Lesson 4: What is a Website?</h3>
+<p>
+A website is a collection of connected
+web pages that people can visit through
+an internet browser.
+</p>
+</div>
+
+<div class="lesson">
+<h3>Lesson 5: What is Web Hosting?</h3>
+<p>
+Web hosting makes website files available
+online so visitors can access them through
+a web address.
+</p>
+</div>
+
+</section>
+
+<!-- MORE EDUCATION -->
+
+<section>
+
+<div class="section-title">
+<h2>Explore More <span>Learning Topics</span></h2>
+<p>Technology knowledge for everyone.</p>
+</div>
+
 <div class="cards">
+
 <div class="card">
-<h3>Website Design</h3>
-<p>Creating attractive and modern website layouts.</p>
+<div class="card-content">
+<div class="icon">🌐</div>
+<h3>How the Internet Works</h3>
+<p>
+Understand websites, browsers, servers,
+internet connections and how information
+travels around the world.
+</p>
+</div>
 </div>
 
 <div class="card">
-<h3>Personal Websites</h3>
-<p>Building online portfolios and personal pages.</p>
+<div class="card-content">
+<div class="icon">🤖</div>
+<h3>Robotics</h3>
+<p>
+Discover robots, automation, sensors
+and machines that can perform tasks.
+</p>
+</div>
 </div>
 
 <div class="card">
-<h3>Business Websites</h3>
-<p>Learning to create websites for businesses.</p>
+<div class="card-content">
+<div class="icon">☁️</div>
+<h3>Cloud Computing</h3>
+<p>
+Learn how online storage and cloud
+services help people access information
+from different devices.
+</p>
 </div>
 </div>
+
+<div class="card">
+<div class="card-content">
+<div class="icon">📱</div>
+<h3>Mobile Applications</h3>
+<p>
+Discover how applications are designed,
+developed and used on smartphones.
+</p>
+</div>
+</div>
+
+<div class="card">
+<div class="card-content">
+<div class="icon">🎮</div>
+<h3>Gaming Technology</h3>
+<p>
+Explore game development, graphics,
+game engines and virtual environments.
+</p>
+</div>
+</div>
+
+<div class="card">
+<div class="card-content">
+<div class="icon">🛰️</div>
+<h3>Space Technology</h3>
+<p>
+Discover satellites, spacecraft,
+space exploration and modern science.
+</p>
+</div>
+</div>
+
+</div>
+
 </section>
 
-<section id="projects">
-<h2>My Projects</h2>
-<div class="cards">
-<div class="card">
-<h3>My First Website</h3>
-<p>My first website, built with HTML and CSS and published online.</p>
+<!-- VIDEOS -->
+
+<section class="dark-section" id="videos">
+
+<div class="section-title">
+<h2>Technology <span>Video Centre</span></h2>
+<p>Watch educational videos and discover new skills.</p>
 </div>
 
-<div class="card">
-<h3>My Digital Journey</h3>
-<p>A growing collection of my learning and creative projects.</p>
+<div class="video-grid">
+
+<div class="video-card">
+<iframe
+src="https://www.youtube.com/embed/a_iQb1lnAEQ"
+title="HTML and CSS beginner course"
+allowfullscreen>
+</iframe>
+<h3>Learn HTML and CSS</h3>
+<p>
+An introduction to website structure
+and design.
+</p>
 </div>
 
-<div class="card">
-<h3>Future Projects</h3>
-<p>More exciting website projects are coming soon.</p>
+<div class="video-card">
+<iframe
+src="https://www.youtube.com/embed/PkZNo7MFNFg"
+title="JavaScript course"
+allowfullscreen>
+</iframe>
+<h3>Learn JavaScript</h3>
+<p>
+Discover programming and interactive
+website development.
+</p>
 </div>
+
+<div class="video-card">
+<iframe
+src="https://www.youtube.com/embed/aircAruvnKk"
+title="Neural networks explained"
+allowfullscreen>
+</iframe>
+<h3>Understanding Artificial Intelligence</h3>
+<p>
+Explore neural networks and the ideas
+behind machine learning.
+</p>
 </div>
+
+</div>
+
+<p style="text-align:center;color:#b8c0ce;margin-top:30px;">
+Videos are embedded from YouTube. An internet connection
+is required to watch them.
+</p>
+
 </section>
+
+<!-- PHOTO GALLERY -->
 
 <section id="gallery">
-<h2>Photo Gallery</h2>
-<p class="section-text">
-A collection of technology, creativity and inspiration.
-</p>
+
+<div class="section-title">
+<h2>Digital <span>Picture Gallery</span></h2>
+<p>Explore beautiful photographs from the world of technology.</p>
+</div>
 
 <div class="gallery">
-<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600" alt="Computer workspace">
 
-<img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=600" alt="Technology team">
+<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800" alt="Laptop workspace">
 
-<img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=600" alt="Technology equipment">
+<img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=800" alt="Technology team">
+
+<img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=800" alt="Computer circuit">
+
+<img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=800" alt="Cybersecurity">
+
+<img src="https://images.unsplash.com/photo-1526378722484-bd91ca387e72?w=800" alt="Computer programming">
+
+<img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800" alt="Digital technology">
+
+<img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=800" alt="People working together">
+
+<img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800" alt="Digital analytics">
+
+<img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=800" alt="Smartphone technology">
+
+<img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800" alt="Digital world">
+
+<img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=800" alt="Robotics">
+
+<img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=800" alt="Technology electronics">
+
 </div>
+
 </section>
 
-<section id="videos">
-<h2>Video Gallery</h2>
-<p class="section-text">
-My video collection will appear here as I add my own videos.
-</p>
+<!-- TECHNOLOGY FACTS -->
 
-<div class="card" style="margin:30px auto;">
-<h3>Coming Soon</h3>
-<p>Exciting video content will be added here.</p>
+<section class="dark-section">
+
+<div class="section-title">
+<h2>Interesting <span>Technology Facts</span></h2>
+<p>Discover some fascinating things about technology.</p>
 </div>
+
+<div class="facts">
+
+<div class="fact">
+<h3>Internet</h3>
+<p>The internet connects computers and devices across the world.</p>
+</div>
+
+<div class="fact">
+<h3>Artificial Intelligence</h3>
+<p>AI systems can analyse information and perform many useful tasks.</p>
+</div>
+
+<div class="fact">
+<h3>GPS</h3>
+<p>GPS uses satellite signals to help determine location.</p>
+</div>
+
+<div class="fact">
+<h3>Cloud Storage</h3>
+<p>Cloud storage allows people to save and access files online.</p>
+</div>
+
+</div>
+
 </section>
 
-<section id="goals">
-<h2>My Future Goals</h2>
-<div class="section-text">
-<p>
-Become a professional web developer.
-</p>
-<p>
-Build useful websites and digital projects.
-</p>
-<p>
-Work with people from different parts of the world.
-</p>
-<p>
-Continue learning and improving my skills.
-</p>
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+<div class="section-title">
+<h2>Connect With <span>Paul Wisdom</span></h2>
+<p>Thank you for exploring my Digital World.</p>
 </div>
-</section>
 
-<section id="contact">
-<h2>Contact Me</h2>
-
-<div class="contact-box">
-<p>Thank you for visiting my website.</p>
-<br>
-<p>For enquiries and communication:</p>
-<br>
 <p>
-Email:
-<a href="mailto:rord50067@gmail.com">
-rord50067@gmail.com
+Have a question, suggestion or idea?
+I would love to hear from you.
+</p>
+
+<a class="button" href="mailto:rord50067@gmail.com">
+CONTACT ME BY EMAIL
 </a>
-</p>
-</div>
+
 </section>
 
 <footer>
-<p><strong>PAUL WISDOM</strong></p>
-<p>Learning Today, Building Tomorrow.</p>
-<br>
+
+<strong>PAUL WISDOM — DIGITAL WORLD</strong>
+
+<p>Technology | Education | Innovation | Creativity</p>
+
+<p>Learning Today. Building Tomorrow.</p>
+
 <p>© 2026 Paul Wisdom. All Rights Reserved.</p>
+
 </footer>
 
+<a href="#home" id="top">↑</a>
+
 </body>
-</html>
+  </html>
