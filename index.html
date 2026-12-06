@@ -819,6 +819,12 @@ CONTACT ME BY EMAIL
 </footer>
 
 <a href="#home" id="top">↑</a>
-
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./sw.js");
+  });
+}
+</script>
 </body>
   </html>
