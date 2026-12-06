@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Paul Wisdom | Personal Website</title>
+<title>Paul Wisdom | Official Website</title>
 
 <style>
 * {
@@ -15,212 +15,380 @@
 }
 
 body {
+  background: #080808;
+  color: #eee;
   font-family: Arial, sans-serif;
-  background: #e6f2ff;
-  color: #111111;
+  line-height: 1.7;
 }
 
 header {
-  background: #071b3a;
-  color: white;
-  padding: 25px;
+  background: #080808;
+  padding: 22px;
   text-align: center;
+  border-bottom: 1px solid #b89445;
 }
 
-header h1 {
-  font-size: 30px;
+.logo {
+  color: #d4af37;
+  font-size: 28px;
+  font-weight: bold;
+  letter-spacing: 3px;
 }
 
 nav {
-  background: #102e59;
-  padding: 18px;
+  background: #111;
+  padding: 18px 10px;
   text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 10;
 }
 
 nav a {
-  color: white;
+  color: #d4af37;
   text-decoration: none;
-  margin: 12px;
-  font-weight: bold;
+  margin: 10px;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: white;
 }
 
 .hero {
-  background: linear-gradient(135deg,#071b3a,#1769aa);
-  color: white;
+  min-height: 550px;
+  padding: 130px 20px;
   text-align: center;
-  padding: 90px 20px;
+  background:
+  linear-gradient(rgba(0,0,0,.75),rgba(0,0,0,.85)),
+  url("https://images.unsplash.com/photo-1518770660439-4636190af475?w=1600");
+  background-size: cover;
+  background-position: center;
 }
 
-.hero h2 {
-  font-size: 38px;
+.hero h1 {
+  color: #d4af37;
+  font-size: 45px;
   margin-bottom: 20px;
 }
 
 .hero p {
   font-size: 19px;
-  line-height: 1.7;
+  max-width: 700px;
+  margin: auto;
 }
 
-button {
-  background: #00b4d8;
-  color: white;
-  border: none;
-  padding: 15px 30px;
-  margin-top: 25px;
-  border-radius: 8px;
-  font-size: 17px;
+.gold-button {
+  display: inline-block;
+  background: #d4af37;
+  color: #080808;
+  padding: 13px 28px;
+  margin-top: 28px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
 }
 
 section {
-  padding: 65px 20px;
+  padding: 75px 20px;
   text-align: center;
+  border-bottom: 1px solid #252525;
 }
 
 section h2 {
-  color: #071b3a;
-  font-size: 30px;
+  color: #d4af37;
+  font-size: 32px;
   margin-bottom: 25px;
 }
 
-section p {
-  max-width: 700px;
+.section-text {
+  max-width: 750px;
   margin: auto;
-  line-height: 1.8;
-  font-size: 17px;
+  color: #ccc;
 }
 
-.services {
+.cards {
   display: flex;
   justify-content: center;
   flex-wrap: wrap;
-  gap: 20px;
-  margin-top: 30px;
+  gap: 22px;
+  margin-top: 35px;
 }
 
 .card {
-  background: white;
-  padding: 30px;
-  width: 280px;
+  background: #151515;
+  border: 1px solid #8b702e;
   border-radius: 12px;
-  box-shadow: 0 3px 12px #ccc;
+  padding: 28px;
+  width: 280px;
+  transition: .3s;
+}
+
+.card:hover {
+  transform: translateY(-7px);
+  border-color: #d4af37;
 }
 
 .card h3 {
-  color: #1769aa;
-  margin-bottom: 15px;
+  color: #d4af37;
+  margin-bottom: 12px;
 }
 
-#contact {
-  background: #e2edf8;
+.card p {
+  color: #ccc;
 }
 
-#contact a {
-  color: #0756a5;
-  font-weight: bold;
+.gallery {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-top: 30px;
+}
+
+.gallery img {
+  width: 280px;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 2px solid #d4af37;
+}
+
+.video-box {
+  max-width: 700px;
+  margin: 30px auto;
+}
+
+.video-box video {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.contact-box {
+  background: #151515;
+  max-width: 650px;
+  padding: 35px;
+  margin: auto;
+  border: 1px solid #d4af37;
+  border-radius: 12px;
+}
+
+.contact-box a {
+  color: #d4af37;
 }
 
 footer {
-  background: #071b3a;
-  color: white;
+  background: #050505;
+  color: #aaa;
   text-align: center;
-  padding: 25px;
-}section {
-  background: white;
-  padding: 25px;
-  margin: 20px 0;
-  border-radius: 15px;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  padding: 35px;
 }
 
-h2 {
-  color: #0756a3;
+footer strong {
+  color: #d4af37;
 }
 
-a {
-  color: #0756a3;
-  font-weight: bold;
+@media(max-width:600px) {
+  .hero h1 {
+    font-size: 32px;
   }
+
+  nav a {
+    display: inline-block;
+    margin: 6px;
+  }
+
+  section {
+    padding: 55px 15px;
+  }
+}
 </style>
 </head>
 
 <body>
 
 <header>
-<h1>PAUL WISDOM</h1>
-<p>Future Web Developer | Creative Thinker</p>
+<div class="logo">PAUL WISDOM</div>
+<p>Personal Website & Digital Portfolio</p>
 </header>
 
 <nav>
-<a href="#home">Home</a>
-<a href="#about">About</a>
-<a href="#services">Services</a>
-<a href="#contact">Contact</a>
+<a href="#home">HOME</a>
+<a href="#about">ABOUT</a>
+<a href="#skills">SKILLS</a>
+<a href="#services">SERVICES</a>
+<a href="#projects">PROJECTS</a>
+<a href="#gallery">GALLERY</a>
+<a href="#videos">VIDEOS</a>
+<a href="#contact">CONTACT</a>
 </nav>
 
 <div class="hero" id="home">
-<h1>Welcome to Paul Wisdom's Website</h1>
-<p>Hello! My name is Paul Wisdom.</p>
-<p>I am learning web development and building my future in technology.</p>
-<a href="#about">
-<button>Discover More</button>
-</a>
+<h1>Welcome to Paul Wisdom's World</h1>
+<p>
+Learning today, building tomorrow.
+Exploring technology, creativity and new opportunities.
+</p>
+<a href="#about" class="gold-button">DISCOVER MY JOURNEY</a>
 </div>
 
 <section id="about">
 <h2>About Me</h2>
+<div class="section-text">
 <p>
 My name is Paul Wisdom. I am an ambitious young person
-with a passion for technology and creativity.
-
-I enjoy learning new things, solving problems and
-developing my skills.
-
-My dream is to become a professional web developer
-and build amazing websites for people around the world.
+with a passion for technology, creativity and learning.
 </p>
+<br>
+<p>
+I enjoy discovering new skills, exploring the digital world
+and challenging myself to become better every day.
+</p>
+<br>
+<p>
+My ambition is to become a professional web developer
+and create useful digital experiences for people around the world.
+</p>
+</div>
+</section>
+
+<section id="skills">
+<h2>My Skills</h2>
+<p class="section-text">
+I am developing my knowledge of web development
+and modern technology.
+</p>
+
+<div class="cards">
+<div class="card">
+<h3>HTML</h3>
+<p>Learning to build the structure of websites.</p>
+</div>
+
+<div class="card">
+<h3>CSS</h3>
+<p>Learning to create beautiful website designs.</p>
+</div>
+
+<div class="card">
+<h3>JavaScript</h3>
+<p>Preparing to create interactive websites.</p>
+</div>
+
+<div class="card">
+<h3>Creative Thinking</h3>
+<p>Exploring ideas and finding digital solutions.</p>
+</div>
+</div>
 </section>
 
 <section id="services">
-<h2>My Skills and Interests</h2>
-
-<div class="services">
-
+<h2>My Services</h2>
+<div class="cards">
 <div class="card">
-<h3>Web Development</h3>
-<p>I am learning how to build modern websites using HTML and CSS.</p>
+<h3>Website Design</h3>
+<p>Creating attractive and modern website layouts.</p>
 </div>
 
 <div class="card">
-<h3>Technology</h3>
-<p>I enjoy exploring technology and discovering new digital skills.</p>
+<h3>Personal Websites</h3>
+<p>Building online portfolios and personal pages.</p>
 </div>
 
 <div class="card">
-<h3>Creativity</h3>
-<p>I love creative ideas, learning and finding solutions to problems.</p>
+<h3>Business Websites</h3>
+<p>Learning to create websites for businesses.</p>
 </div>
-
 </div>
 </section>
 
-<section>
-<h2>My Goals</h2>
-<p>
-My goal is to become a skilled web developer,
-work with people internationally and create
-useful digital experiences.
+<section id="projects">
+<h2>My Projects</h2>
+<div class="cards">
+<div class="card">
+<h3>My First Website</h3>
+<p>My first website, built with HTML and CSS and published online.</p>
+</div>
+
+<div class="card">
+<h3>My Digital Journey</h3>
+<p>A growing collection of my learning and creative projects.</p>
+</div>
+
+<div class="card">
+<h3>Future Projects</h3>
+<p>More exciting website projects are coming soon.</p>
+</div>
+</div>
+</section>
+
+<section id="gallery">
+<h2>Photo Gallery</h2>
+<p class="section-text">
+A collection of technology, creativity and inspiration.
 </p>
+
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600" alt="Computer workspace">
+
+<img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=600" alt="Technology team">
+
+<img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=600" alt="Technology equipment">
+</div>
+</section>
+
+<section id="videos">
+<h2>Video Gallery</h2>
+<p class="section-text">
+My video collection will appear here as I add my own videos.
+</p>
+
+<div class="card" style="margin:30px auto;">
+<h3>Coming Soon</h3>
+<p>Exciting video content will be added here.</p>
+</div>
+</section>
+
+<section id="goals">
+<h2>My Future Goals</h2>
+<div class="section-text">
+<p>
+Become a professional web developer.
+</p>
+<p>
+Build useful websites and digital projects.
+</p>
+<p>
+Work with people from different parts of the world.
+</p>
+<p>
+Continue learning and improving my skills.
+</p>
+</div>
 </section>
 
 <section id="contact">
 <h2>Contact Me</h2>
-<p>I would love to connect and learn from other people.</p>
-<p>Email: <a href="mailto:rord50067@gmail.com">rord50067@gmail.com</a></p>
+
+<div class="contact-box">
+<p>Thank you for visiting my website.</p>
+<br>
+<p>For enquiries and communication:</p>
+<br>
+<p>
+Email:
+<a href="mailto:rord50067@gmail.com">
+rord50067@gmail.com
+</a>
+</p>
+</div>
 </section>
 
 <footer>
-<p>Copyright © 2026 Paul Wisdom. All Rights Reserved.</p>
-<p>Designed by Paul Wisdom.</p>
+<p><strong>PAUL WISDOM</strong></p>
+<p>Learning Today, Building Tomorrow.</p>
+<br>
+<p>© 2026 Paul Wisdom. All Rights Reserved.</p>
 </footer>
 
 </body>
